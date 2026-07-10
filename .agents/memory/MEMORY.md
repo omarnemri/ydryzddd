@@ -1,0 +1,1 @@
+- [connect-pg-simple + esbuild ESM bundling](connect-pg-simple-esbuild.md) — createTableIfMissing silently no-ops when bundled to ESM; create the sessions table via SQL instead.

@@ -1,0 +1,29 @@
+The backend features are looking great, but we need to structurally align the application layout and navigation to perfectly match Discord's professional architecture while strictly maintaining our current monochromatic, monospace minimalist style.
+
+Please implement the following fixes and architectural updates:
+
+### 1. Discord-style Multi-Column Navigation Layout
+- **Far-Left Sidebar (Server/Global Navigation):** Introduce a narrow global sidebar containing:
+  - Direct Messages (DM) button.
+  - Discover button.
+  - Active Server icons (represented textually/minimally, e.g., [S1], [S2] or server initials).
+- **Sub-Sidebar (Contextual Navigation):** When a server or section is selected, this sidebar updates dynamically:
+  - Do not just write a generic "CHANNELS" header. It must show the selected Server Name at the top.
+  - Below the server name, list the categorized Text Channels (# general, # announcements) and Voice Rooms (🔈 voice-1).
+  - Clicking a channel opens that specific channel's chat view immediately in the main panel.
+
+### 2. Full Account Settings Modal & Theme Fixes
+- **Profile Redesign:** Change the profile picture/avatar shape to a perfect circle (border-radius: 50%) instead of a square across the entire app.
+- **Settings Trigger:** Clicking on the user profile area at the bottom left must open a full Account Settings overlay/modal.
+- **Settings Features:** Inside this modal, include tabs/sections for:
+  - **My Account:** Change Profile Picture, Change Password, and Log Out.
+  - **Appearance:** Bring back the Light Mode / Dark Mode toggle here (since it was removed from the main bar).
+
+### 3. Audio/Voice Rooms Implementation
+- Implement fully functional or simulated real-time **Voice Rooms** (under the channel list).
+- When a user clicks a Voice Room, they should "join" it visually, showing their username underneath the voice channel name just like Discord.
+
+### 4. Fix File & Image Uploads
+- Fix the issue where images and files are not being sent or rendered. Ensure that clicking the attachment/upload mechanism properly appends the image/file data to the message payload and renders inline images or downloadable file components cleanly inside the monospace chat log.
+
+Keep the exact same minimalist fonts and borders. Let's make this layout ultra-professional and structurally identical to Discord!

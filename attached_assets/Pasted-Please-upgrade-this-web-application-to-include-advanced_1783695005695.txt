@@ -1,0 +1,29 @@
+Please upgrade this web application to include advanced, production-grade features inspired by Discord, while strictly preserving the current visual identity, color scheme, typography (monospace font), and minimalist design structure. Do not change the existing styling patterns.
+
+### Specific UI Clean-ups:
+1. Completely remove the theme toggle icon (sun/moon light-dark mode icon). Keep the dark theme as default or strictly stick to the current clean toggle-less design.
+2. Completely remove the shield icon and any unnecessary status icons next to the profile/username details at the bottom.
+
+### Advanced Discord-like Features to Implement:
+1. Advanced Channel Management:
+   - Ability for admins to create text channels, voice channels (or audio rooms), and category folders to group channels.
+   - Channel descriptions, topic settings, and custom permissions per channel.
+
+2. Rich Chat & Message Actions:
+   - Add options on hover for each message: Edit message, Delete message, Pin message to channel, and Add emoji reactions.
+   - Reply system: Ability to reply to a specific message, showing a small threaded preview above the reply.
+   - File & Image Sharing: Allow users to upload images or files directly into the chat.
+
+3. Professional Roles & Permissions System:
+   - An Admin Panel/Settings menu where roles can be created (e.g., Owner, Admin, Moderator, Member).
+   - Assign custom colors to roles (applied to names in chat) and toggle specific permissions (Manage channels, Kick members, Pin messages).
+
+4. Real-time User Presence & Status:
+   - Detailed sidebar showing Online, Idle, Do Not Disturb, and Offline members.
+   - Ability for users to set a custom status message (e.g., "Coding...").
+
+5. Message Search & Mentions:
+   - A search bar to find past messages within a channel or across the entire server.
+   - Support for @mentions (notifying specific users) and @everyone.
+
+Ensure all backend logic, database schemas, and WebSocket events are fully implemented with strict error handling, validation, and real-time synchronization. Maintain the exact minimalist aesthetic during this upgrade.
